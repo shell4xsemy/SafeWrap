@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.uv/
+
+# Virtual environments
+.venv
+
+# ENV
+.env
+
+
+# OS
+.DS_Store
+Thumbs.db
